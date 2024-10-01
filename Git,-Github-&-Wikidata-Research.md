@@ -10,14 +10,14 @@ Snapshots (Commits): Every change is stored as a snapshot of the project, which 
 
 ### Commands I Practiced:
 
-**git init:** Initializes a new Git repository.    
-**git add <file>:** Stages changes for the next commit.   
-**git commit -m "message":** Commits changes to the local repository with a message.  
-**git branch <branch_name>:** Creates a new branch.  
-**git remote add origin <repository-url>:** This command establishes a link between your local Git repository and a remote repository.  
-**git push -u origin main:** This command uploads your local changes from the main branch to the origin remote repository and sets up a tracking relationship so future pushes and pulls can be done with simpler commands.  
-**git pull origin main:** This command retrieves the latest changes from the main branch of the origin remote repository and merges them into your current branch, ensuring your local repository is up to date with the remote.  
-**git log:** This command provides a detailed history of commits in your current branch, helping you track changes and understand the project's development over time.  
+`git init:` Initializes a new Git repository.    
+`git add <file>:` Stages changes for the next commit.   
+`git commit -m "message":` Commits changes to the local repository with a message.  
+`git branch <branch_name>:` Creates a new branch.  
+`git remote add origin <repository-url>:` This command establishes a link between your local Git repository and a remote repository.  
+`git push -u origin main:` This command uploads your local changes from the main branch to the origin remote repository and sets up a tracking relationship so future pushes and pulls can be done with simpler commands.  
+`git pull origin main:` This command retrieves the latest changes from the main branch of the origin remote repository and merges them into your current branch, ensuring your local repository is up to date with the remote.  
+`git log:` This command provides a detailed history of commits in your current branch, helping you track changes and understand the project's development over time.  
 
 ### Used Resources:
 [Git For Ages 4 And Up](https://youtu.be/1ffBJ4sVUb4)  
