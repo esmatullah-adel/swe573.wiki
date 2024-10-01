@@ -1,5 +1,3 @@
-# Git, Github & Wikidata Research
-
 This page outlines my research and learnings about Git, GitHub as a version control platform, and working with the Wikidata API.
 
 ## 1. Git as a Version Control System
