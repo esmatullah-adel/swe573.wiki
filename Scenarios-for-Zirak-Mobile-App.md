@@ -196,3 +196,67 @@ A customer wants to exchange one currency for another. The app should record the
 6. **Completion:**
    - The employee prints or emails the receipt of the exchange to the customer.
    - The transaction details can be accessed later for reporting, such as generating a summary of daily exchanges.
+
+## Scenario 9: Using a Fingerprint Device for Transaction Authentication
+
+**Objective:**  
+To add an extra layer of security, the app should allow the use of a fingerprint device to verify the customer's identity before completing a transaction such as a deposit, withdrawal, or transfer.
+
+### Step-by-Step Interaction:
+
+1. **Transaction Initiation:**
+   - The employee selects a transaction (e.g., **Deposit**, **Withdraw**, or **Transfer**) and enters the customer’s details.
+   - The app displays the transaction summary, including the amount and account information.
+
+2. **Fingerprint Device Prompt:**
+   - Before completing the transaction, the app prompts the employee to verify the customer’s identity via the connected fingerprint device.
+   - The employee instructs the customer to place their finger on the fingerprint scanner.
+
+3. **Fingerprint Verification:**
+   - The fingerprint device scans the customer's fingerprint.
+   - The app compares the scanned fingerprint against the stored record in the customer’s profile.
+
+4. **Authentication Success:**
+   - If the fingerprint matches, the app proceeds to complete the transaction and updates the database.
+   - A confirmation message is shown, and the employee prints or emails the transaction receipt.
+
+5. **Authentication Failure:**
+   - If the fingerprint does not match, the app notifies the employee and blocks the transaction.
+   - The employee can attempt the fingerprint scan again or follow manual authentication procedures.
+
+6. **Completion and Storage:**
+   - The fingerprint verification details (e.g., time, date, and success/failure status) are stored in the transaction record for future reference.
+   - The transaction is completed, and the employee shares the receipt with the customer.
+
+---
+
+## Scenario 10: Using a Webcam for Transaction Evidence
+
+**Objective:**  
+To capture visual evidence of a transaction, the app uses a connected webcam to take a photo of the customer during a transaction (e.g., deposit, withdrawal, transfer). This photo is stored as part of the transaction record for future verification.
+
+### Step-by-Step Interaction:
+
+1. **Transaction Initiation:**
+   - The employee initiates a transaction (e.g., **Deposit**, **Withdraw**, or **Transfer**) by selecting the appropriate option and entering the customer’s details.
+
+2. **Webcam Activation:**
+   - Before finalizing the transaction, the app activates the connected webcam and prompts the employee to capture a photo of the customer.
+   - The customer is instructed to face the webcam for identification.
+
+3. **Photo Capture:**
+   - The employee captures the photo using the webcam.
+   - The app saves the image as part of the transaction record, associating it with the transaction details.
+
+4. **Transaction Completion:**
+   - After the photo is captured and attached to the record, the employee reviews the transaction details and confirms the transaction.
+   - The app completes the transaction and updates the customer’s account accordingly.
+
+5. **Photo Storage and Access:**
+   - The captured photo, along with the transaction details (e.g., date, time, amount), is stored in the database for future reference.
+   - The photo can be viewed later if needed for auditing or verification purposes.
+
+6. **Completion:**
+   - The transaction is confirmed, and a receipt is generated and shared with the customer.
+   - The system logs the transaction, with the photo attached as evidence, in the customer’s profile and the company’s transaction history.
+
