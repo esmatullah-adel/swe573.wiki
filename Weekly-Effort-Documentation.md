@@ -22,7 +22,7 @@
 **Type of work:** Research  
 
 
-# Summary for the Week:
+# Summary for the 1th Week:
 
 ## Personal Weekly Effort:
 
@@ -33,5 +33,31 @@
 * README file were modified according to the project  
 * Some tests were made with Wikidata APIs  
 
-
 **Project Development Status:** Currently project is in the planning status.
+
+***
+
+# Week 2
+### Date: [02-10-2024] – [08-10-2024]
+
+**Task:** Studying other developed systems and finding the gap  
+**Duration:** 60 minutes  
+**Type of work:** Research  
+
+**Task:** Writing Scenarios  
+**Duration:** 120 minutes  
+**Type of work:** Research & Writing
+
+
+# Summary for the 2nd Week:
+
+## Personal Weekly Effort:
+
+**Total time spent:** About 3 hours  
+**Key accomplishments:**  
+* The already developed systems in the market were studied  
+* Some gaps found in these systems after roughly reviewing these systems.  
+* Some scenarios were written for the system.  
+
+
+**Project Development Status:** Currently project is in the requirements elicitation status.
