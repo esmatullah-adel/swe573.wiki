@@ -24,8 +24,6 @@
 
 # Summary for the 1th Week:
 
-## Personal Weekly Effort:
-
 **Total time spent:** About 3 hours  
 **Key accomplishments:**  
 * Both local and Github repositories created.  
@@ -51,8 +49,6 @@
 
 # Summary for the 2nd Week:
 
-## Personal Weekly Effort:
-
 **Total time spent:** About 3 hours  
 **Key accomplishments:**  
 * The already developed systems in the market were studied  
@@ -71,20 +67,22 @@
 **Duration:** 40 minutes  
 **Type of work:** Installation  
 
-**Task:** Writing Scenarios  
-**Duration:** 120 minutes  
-**Type of work:** Research & Writing
+**Task:** Installing different Virtual Machines for running and testing of the app  
+**Duration:** 4 hours  
+**Type of work:** Research and Installation
+
+**Task:** Writing milestones for the project  
+**Duration:** 80 minutes  
+**Type of work:** Research and Documentation
 
 
 # Summary for the 3rd Week:
 
-## Personal Weekly Effort:
-
-**Total time spent:** About 3 hours  
+**Total time spent:** About 6 hours  
 **Key accomplishments:**  
-* The already developed systems in the market were studied  
-* Some gaps found in these systems after roughly reviewing these systems.  
-* Some scenarios were written for the system.  
+* Latest version of JDK, Android Studio were installed  
+* Android x86 virtual machine with virtual box were installed  
+* Milestones for the project were documented   
 
 
-**Project Development Status:** Currently project is in the requirements elicitation status.
+**Project Development Status:** Currently project is in the planning status.
