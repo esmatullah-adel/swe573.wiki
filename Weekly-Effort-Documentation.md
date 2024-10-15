@@ -61,3 +61,30 @@
 
 
 **Project Development Status:** Currently project is in the requirements elicitation status.
+
+***
+
+# Week 3
+### Date: [09-10-2024] – [15-10-2024]
+
+**Task:** Downloading and installing the latest versions of JDK and Android Studio 
+**Duration:** 40 minutes  
+**Type of work:** Installation  
+
+**Task:** Writing Scenarios  
+**Duration:** 120 minutes  
+**Type of work:** Research & Writing
+
+
+# Summary for the 3rd Week:
+
+## Personal Weekly Effort:
+
+**Total time spent:** About 3 hours  
+**Key accomplishments:**  
+* The already developed systems in the market were studied  
+* Some gaps found in these systems after roughly reviewing these systems.  
+* Some scenarios were written for the system.  
+
+
+**Project Development Status:** Currently project is in the requirements elicitation status.
