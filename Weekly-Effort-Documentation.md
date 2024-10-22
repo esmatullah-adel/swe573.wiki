@@ -86,3 +86,39 @@
 
 
 **Project Development Status:** Currently project is in the planning status.
+
+***
+
+# Week 4
+### Date: [16-10-2024] – [22-10-2024]
+
+**Task:** Downloading and installing the Visual Studio Code, Python and Django   
+**Duration:** 30 minutes  
+**Type of work:** Research, Download and Installation   
+
+**Task:** Creating database with related tables in MySQL for the app  
+**Duration:** 40 minutes   
+**Type of work:** Research and Development   
+
+**Task:** Creating new project using Django   
+**Duration:** 30 minutes   
+**Type of work:** Research and Coding   
+
+**Task:** Connecting database with the project   
+**Duration:** 50 minutes   
+**Type of work:** Research and Coding    
+
+**Task:** Studying Django framework   
+**Duration:** 90 minutes   
+**Type of work:** Research   
+
+
+# Summary for the 4th Week:
+
+**Total time spent:** About 4 hours  
+**Key accomplishments:**  
+* Environment Setup for Development  
+* Creating new database for the project  
+* Creating new project and connecting it with DB   
+
+**Project Development Status:** Currently project is in the implementation status.
