@@ -145,3 +145,30 @@
 * The first version of posting mystery object completed
 
 **Project Development Status:** Currently project is in the implementation status 
+
+***
+
+# Week 7 
+### Date: [06-10-2024] – [12-11-2024]
+
+**Task:** Using adminlte template for the project   
+**Duration:** 2 hours  
+**Type of work:** Research and Coding   
+
+**Task:** Customizing adminlte template for the project  
+**Duration:** 6 hours   
+**Type of work:** Research and Development 
+
+**Task:** Add some attributes to the mystery object  
+**Duration:** 1 hours   
+**Type of work:** Development   
+
+
+# Summary for the 7th Week:
+
+**Total time spent:** About 9 hours  
+**Key accomplishments:**  
+* Setting a cool and reusable template for the project. 
+* Add some extra attributes to the mystery object.
+
+**Project Development Status:** Currently project is in the implementation status 
