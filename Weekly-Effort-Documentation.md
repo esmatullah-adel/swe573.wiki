@@ -149,7 +149,7 @@
 ***
 
 # Week 7 
-### Date: [06-10-2024] – [12-11-2024]
+### Date: [06-11-2024] – [12-11-2024]
 
 **Task:** Using adminlte template for the project   
 **Duration:** 2 hours  
@@ -176,7 +176,7 @@
 ***
 
 # Week 8 
-### Date: [13-10-2024] – [19-11-2024]
+### Date: [13-11-2024] – [19-11-2024]
 
 **Task:** Developing new user creation for the project   
 **Duration:** 3 hours  
@@ -197,5 +197,28 @@
 **Key accomplishments:**  
 * Completing user management module for the project. 
 * Add a quck search functionality to the mystery objects.
+
+**Project Development Status:** Currently project is in the implementation status 
+
+***
+
+# Week 9 
+### Date: [20-11-2024] – [26-11-2024]
+
+**Task:** Dockerization for the project   
+**Duration:** 8 hours  
+**Type of work:** Research and installation   
+
+**Task:** Developing a datatable for the mystery objects printing and pagination  
+**Duration:** 3 hours   
+**Type of work:** Development   
+
+
+# Summary for the 9th Week:
+
+**Total time spent:** About 11 hours  
+**Key accomplishments:**  
+* Dockerizing the project but still there is a bug. 
+* Add a print functionality and pagination to the mystery objects.
 
 **Project Development Status:** Currently project is in the implementation status 
