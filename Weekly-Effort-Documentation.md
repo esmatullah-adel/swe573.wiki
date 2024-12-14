@@ -172,3 +172,30 @@
 * Add some extra attributes to the mystery object.
 
 **Project Development Status:** Currently project is in the implementation status 
+
+***
+
+# Week 8 
+### Date: [13-10-2024] – [19-11-2024]
+
+**Task:** Developing new user creation for the project   
+**Duration:** 3 hours  
+**Type of work:** Research and Coding   
+
+**Task:** Working on user login and user logout  
+**Duration:** 4 hours   
+**Type of work:** Research and Development 
+
+**Task:** Developing a quick search for the mystery objects  
+**Duration:** 1 hours   
+**Type of work:** Development   
+
+
+# Summary for the 8th Week:
+
+**Total time spent:** About 8 hours  
+**Key accomplishments:**  
+* Completing user management module for the project. 
+* Add a quck search functionality to the mystery objects.
+
+**Project Development Status:** Currently project is in the implementation status 
