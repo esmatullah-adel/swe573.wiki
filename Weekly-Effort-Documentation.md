@@ -222,3 +222,26 @@
 * Add a print functionality and pagination to the mystery objects.
 
 **Project Development Status:** Currently project is in the implementation status 
+
+***
+
+# Week 10 
+### Date: [27-11-2024] – [04-12-2024]
+
+**Task:** Completing dockerization of the project   
+**Duration:** 5 hours  
+**Type of work:** Research   
+
+**Task:** Deploying the project  
+**Duration:** 15 hours   
+**Type of work:** Deployment   
+
+
+# Summary for the 10th Week:
+
+**Total time spent:** About 20 hours  
+**Key accomplishments:**  
+* Finishing project dockerization. 
+* Successfully deploying the project.
+
+**Project Development Status:** Currently first version of the project is deploye but still it is in the implementation status 
