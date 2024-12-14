@@ -245,3 +245,31 @@
 * Successfully deploying the project.
 
 **Project Development Status:** Currently first version of the project is deploye but still it is in the implementation status 
+
+***
+
+# Week 11 
+### Date: [05-12-2024] – [11-12-2024]
+
+**Task:** Completing comment module   
+**Duration:** 5 hours  
+**Type of work:** Research and coding   
+
+**Task:** Completing user profile module  
+**Duration:** 6 hours   
+**Type of work:** Research and Development     
+
+**Task:** using google maps for selecting mystery object location  
+**Duration:** 3 hours   
+**Type of work:** Research and Development   
+
+
+# Summary for the 11th Week:
+
+**Total time spent:** About 14 hours  
+**Key accomplishments:**  
+* Finishing comment module. 
+* Finishing user profile module. 
+* Using google map for location selection.
+
+**Project Development Status:** Currently first version of the project is deploye but still it is in the implementation status 
