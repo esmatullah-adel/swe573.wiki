@@ -122,3 +122,26 @@
 * Creating new project and connecting it with DB   
 
 **Project Development Status:** Currently project is in the implementation status.
+
+***
+
+# Week 5 & 6 
+### Date: [23-10-2024] – [05-11-2024]
+
+**Task:** MySQL connection bug fixed   
+**Duration:** 2 hours  
+**Type of work:** Research and Coding   
+
+**Task:** Development of post module for the project  
+**Duration:** 12 hours   
+**Type of work:** Research and Development   
+
+
+# Summary for the 5th and 6th Week:
+
+**Total time spent:** About 14 hours  
+**Key accomplishments:**  
+* MySQL connection bug fixed 
+* The first version of posting mystery object completed
+
+**Project Development Status:** Currently project is in the implementation status 
