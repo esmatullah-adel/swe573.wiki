@@ -1,5 +1,5 @@
 
-## Zirak Android App - Project Milestones
+## SWE573 - Course Project Milestones
 
 ### Milestone 1: Project Setup & Planning
 
