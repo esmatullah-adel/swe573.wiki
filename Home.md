@@ -1,1 +1,1 @@
-Welcome to the zirak_mobile_app wiki!
+Welcome to the Software Development Practice (SWE573) course project Wiki!
