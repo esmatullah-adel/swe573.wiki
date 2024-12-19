@@ -244,7 +244,7 @@
 * Finishing project dockerization. 
 * Successfully deploying the project.
 
-**Project Development Status:** Currently first version of the project is deploye but still it is in the implementation status 
+**Project Development Status:** Currently first version of the project is deployed but still it is in the implementation status 
 
 ***
 
@@ -272,7 +272,7 @@
 * Finishing user profile module. 
 * Using google map for location selection.
 
-**Project Development Status:** Currently first version of the project is deployed but still it is in the implementation status 
+**Project Development Status:** Currently project is in the testing status 
 
 ***
 
