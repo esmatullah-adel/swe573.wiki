@@ -226,7 +226,7 @@
 ***
 
 # Week 10 
-### Date: [27-11-2024] – [04-12-2024]
+### Date: [27-11-2024] – [03-12-2024]
 
 **Task:** Completing dockerization of the project   
 **Duration:** 5 hours  
@@ -249,7 +249,7 @@
 ***
 
 # Week 11 
-### Date: [05-12-2024] – [11-12-2024]
+### Date: [04-12-2024] – [10-12-2024]
 
 **Task:** Completing comment module   
 **Duration:** 5 hours  
@@ -272,4 +272,32 @@
 * Finishing user profile module. 
 * Using google map for location selection.
 
-**Project Development Status:** Currently first version of the project is deploye but still it is in the implementation status 
+**Project Development Status:** Currently first version of the project is deployed but still it is in the implementation status 
+
+***
+
+# Week 12 
+### Date: [11-12-2024] – [17-12-2024]
+
+**Task:** Completing advanced search module   
+**Duration:** 12 hours  
+**Type of work:** Research and coding   
+
+**Task:** Completing 11 unit tests for the project  
+**Duration:** 10 hours   
+**Type of work:** Research and Development   
+
+**Task:** Completing zoom functionality for mystery object image  
+**Duration:** 2 hours   
+**Type of work:** Research and Development   
+
+
+# Summary for the 12th Week:
+
+**Total time spent:** About 24 hours  
+**Key accomplishments:**  
+* Finishing advanced search module. 
+* Finishing some unit tests. 
+* Adding zoom functionality for the mystery object image.
+
+**Project Development Status:** Currently project is deployed and completed. 
