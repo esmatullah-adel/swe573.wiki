@@ -22,7 +22,7 @@
 **Type of work:** Research  
 
 
-# Summary for the 1th Week:
+### Summary for the 1th Week:
 
 **Total time spent:** About 3 hours  
 **Key accomplishments:**  
@@ -47,7 +47,7 @@
 **Type of work:** Research & Writing
 
 
-# Summary for the 2nd Week:
+### Summary for the 2nd Week:
 
 **Total time spent:** About 3 hours  
 **Key accomplishments:**  
@@ -76,7 +76,7 @@
 **Type of work:** Research and Documentation
 
 
-# Summary for the 3rd Week:
+### Summary for the 3rd Week:
 
 **Total time spent:** About 6 hours  
 **Key accomplishments:**  
@@ -113,7 +113,7 @@
 **Type of work:** Research   
 
 
-# Summary for the 4th Week:
+### Summary for the 4th Week:
 
 **Total time spent:** About 4 hours  
 **Key accomplishments:**  
@@ -137,7 +137,7 @@
 **Type of work:** Research and Development   
 
 
-# Summary for the 5th and 6th Week:
+### Summary for the 5th and 6th Week:
 
 **Total time spent:** About 14 hours  
 **Key accomplishments:**  
@@ -164,7 +164,7 @@
 **Type of work:** Development   
 
 
-# Summary for the 7th Week:
+### Summary for the 7th Week:
 
 **Total time spent:** About 9 hours  
 **Key accomplishments:**  
@@ -191,7 +191,7 @@
 **Type of work:** Development   
 
 
-# Summary for the 8th Week:
+### Summary for the 8th Week:
 
 **Total time spent:** About 8 hours  
 **Key accomplishments:**  
@@ -214,7 +214,7 @@
 **Type of work:** Development   
 
 
-# Summary for the 9th Week:
+### Summary for the 9th Week:
 
 **Total time spent:** About 11 hours  
 **Key accomplishments:**  
@@ -237,7 +237,7 @@
 **Type of work:** Deployment   
 
 
-# Summary for the 10th Week:
+### Summary for the 10th Week:
 
 **Total time spent:** About 20 hours  
 **Key accomplishments:**  
@@ -264,7 +264,7 @@
 **Type of work:** Research and Development   
 
 
-# Summary for the 11th Week:
+### Summary for the 11th Week:
 
 **Total time spent:** About 14 hours  
 **Key accomplishments:**  
@@ -292,7 +292,7 @@
 **Type of work:** Research and Development   
 
 
-# Summary for the 12th Week:
+### Summary for the 12th Week:
 
 **Total time spent:** About 24 hours  
 **Key accomplishments:**  
