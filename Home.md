@@ -9,7 +9,7 @@ The following is a table which guides you through the effort done during the sem
 | [02-10-2024] – [08-10-2024] | [Week 2: Requirements Gathering & Writing Scenarios](./Weekly-Effort-Documentation#week-2) | Requirements Gathering |
 | [09-10-2024] – [15-10-2024] | [Week 3: Setup project Environment <br> Writing milestones for the project](./Weekly-Effort-Documentation#week-3) | Planning |
 | [16-10-2024] – [22-10-2024] | [Week 4: Creating database <br> Creating new Django project <br> Connecting database with the project](./Weekly-Effort-Documentation#week-4) | Implementation  |
-| [23-10-2024] – [05-11-2024] | [Week 5 & 6: Completing Mystery Object Posting](./Weekly-Effort-Documentation#week-5-&-6) | Implementation  |
+| [23-10-2024] – [05-11-2024] | [Week 5 & 6: Completing Mystery Object Posting](./Weekly-Effort-Documentation##week-5--6) | Implementation  |
 | [06-11-2024] – [12-11-2024] | [Week 7: Customizing adminlte template for the project](./Weekly-Effort-Documentation#week-7) | Implementation  |
 | [13-11-2024] – [19-11-2024] | [Week 8: Completing User Management Module](./Weekly-Effort-Documentation#week-8) | Implementation  |
 | [20-11-2024] – [26-11-2024] | [Week 9: Dockerization for the project](./Weekly-Effort-Documentation#week-9) | Implementation |
