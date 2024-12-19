@@ -1,4 +1,4 @@
-# Week 1
+## Week 1
 ### Date: [24-09-2024] – [01-10-2024]
 
 **Task:** Creating a Local Repository for Zirak Mobile App  
@@ -35,7 +35,7 @@
 
 ***
 
-# Week 2
+## Week 2
 ### Date: [02-10-2024] – [08-10-2024]
 
 **Task:** Studying other developed systems and finding the gap  
@@ -60,7 +60,7 @@
 
 ***
 
-# Week 3
+## Week 3
 ### Date: [09-10-2024] – [15-10-2024]
 
 **Task:** Downloading and installing the latest versions of JDK and Android Studio 
@@ -89,7 +89,7 @@
 
 ***
 
-# Week 4
+## Week 4
 ### Date: [16-10-2024] – [22-10-2024]
 
 **Task:** Downloading and installing the Visual Studio Code, Python and Django   
@@ -125,7 +125,7 @@
 
 ***
 
-# Week 5 & 6 
+## Week 5 & 6 
 ### Date: [23-10-2024] – [05-11-2024]
 
 **Task:** MySQL connection bug fixed   
@@ -148,7 +148,7 @@
 
 ***
 
-# Week 7 
+## Week 7 
 ### Date: [06-11-2024] – [12-11-2024]
 
 **Task:** Using adminlte template for the project   
@@ -175,7 +175,7 @@
 
 ***
 
-# Week 8 
+## Week 8 
 ### Date: [13-11-2024] – [19-11-2024]
 
 **Task:** Developing new user creation for the project   
@@ -202,7 +202,7 @@
 
 ***
 
-# Week 9 
+## Week 9 
 ### Date: [20-11-2024] – [26-11-2024]
 
 **Task:** Dockerization for the project   
@@ -225,7 +225,7 @@
 
 ***
 
-# Week 10 
+## Week 10 
 ### Date: [27-11-2024] – [03-12-2024]
 
 **Task:** Completing dockerization of the project   
@@ -248,7 +248,7 @@
 
 ***
 
-# Week 11 
+## Week 11 
 ### Date: [04-12-2024] – [10-12-2024]
 
 **Task:** Completing comment module   
@@ -276,7 +276,7 @@
 
 ***
 
-# Week 12 
+## Week 12 
 ### Date: [11-12-2024] – [17-12-2024]
 
 **Task:** Completing advanced search module   
