@@ -3,7 +3,7 @@
 | Project Name          | Mystery Object Identification      | -                                         |
 | Project Deployment URL| URL for deployed application       | [Deployed App](https://esmatullah.zirakashna.com/) |
 | Git Repository URL    | URL for project repository         | [Git Repository](https://github.com/esmatullah-adel/swe573) |
-| Git Tag Version URL   | URL for tagged release v0.9        | [Release v0.9](https://github.com/esmatull-ahadel/swe573/releases/tag/v0.9) |
-| Project Report        | Final report of the project        | [Project Report](https://github.com/esmatull-ahadel/swe573/deliverables/project_report.pdf) |
+| Git Tag Version URL   | URL for tagged release v0.9        | [Release v0.9](https://github.com/esmatullah-adel/swe573/releases/tag/v0.9) |
+| Project Report        | Final report of the project        | [Project Report](https://github.com/esmatullah-adel/swe573/tree/main/deliverables/project_report.pdf) |
 | Username              | Test username for deployment       | `muzhda`                                  |
 | Password              | Test password for deployment       | `ABC@1234`                                |
